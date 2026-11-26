@@ -1,0 +1,2 @@
+arm,scenario,stacking_gain,recalibration_gain,alphaearth_gain,alphaearth_gain_lo,alphaearth_gain_hi,n_boot,alphaearth_share_of_stacking_gain
+original,S2_Spatial,0.014480891408534924,-0.003678273739652793,0.018159165148187717,0.017549290808748674,0.018735454591960223,1000,1.2540087924065813

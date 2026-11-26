@@ -1,0 +1,2 @@
+scenario_key,candidate,rescued_rate_mean,rescued_rate_ci95_low,rescued_rate_ci95_high,harmed_rate_mean,harmed_rate_ci95_low,harmed_rate_ci95_high,net_rescue_rate_mean,net_rescue_rate_ci95_low,net_rescue_rate_ci95_high
+S3_Temporal,regularized_context,0.0022793239951642333,0.0021666370298941548,0.002386346955507845,0.0021646332658251414,0.0020717297412769435,0.002256203732323853,0.00011469072933909202,-3.0641240304896824e-05,0.0002596002257964036

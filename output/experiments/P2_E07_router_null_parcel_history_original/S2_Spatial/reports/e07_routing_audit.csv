@@ -1,0 +1,5 @@
+scenario_key,candidate,n_routable,n_routed_correctly,routing_accuracy,mean_alpha_gate,rescued_from_sentinel,harmed_vs_sentinel
+S2_Spatial,regularized_probs,900932,844686,0.9375690951148367,0.02839173749089241,3953,2953
+S2_Spatial,dynamic_probs,900932,844592,0.9374647587165291,0.029845230281352997,4636,3400
+S2_Spatial,regularized_context,900932,843654,0.936423614656822,0.031564462929964066,4828,3801
+S2_Spatial,dynamic_context,900932,843525,0.9362804295995703,0.03268713504076004,5045,4065

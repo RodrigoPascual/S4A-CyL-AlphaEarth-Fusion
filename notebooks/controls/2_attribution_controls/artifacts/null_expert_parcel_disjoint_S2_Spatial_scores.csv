@@ -1,0 +1,16 @@
+arm,scenario,auxiliary,mechanism,val_select_macro_f1,macro_f1_test,gain_vs_sentinel,info,w_sentinel
+parcel_disjoint,S2_Spatial,alphaearth,alone,0.8490381697323848,0.7659073451486018,-0.10185913447096284,{},
+parcel_disjoint,S2_Spatial,alphaearth,late_fusion,0.9403074686699933,0.8778518112834327,0.010085331663868047,,0.61
+parcel_disjoint,S2_Spatial,alphaearth,hgb_stacker,0.9439114475412318,0.8836044977872746,0.01583801816770991,,
+parcel_disjoint,S2_Spatial,null_tile_freq,alone,0.1557590920296917,0.07818394307226786,-0.7895825365472968,"{""tiles"": 18, ""unseen_tile_share_test"": 0.0}",
+parcel_disjoint,S2_Spatial,null_tile_freq,late_fusion,0.9370797537705207,0.8679390012485267,0.00017252162896208567,,0.55
+parcel_disjoint,S2_Spatial,null_tile_freq,hgb_stacker,0.9378672005829275,0.8669641245214551,-0.0008023550981095529,,
+parcel_disjoint,S2_Spatial,null_tile_freq,hgb_stacker_plus_alphaearth,0.9442748258235291,0.8847518335505941,0.0169853539310294,,
+parcel_disjoint,S2_Spatial,null_location_year,alone,0.31168436664363386,0.12377456902078192,-0.7439919105987828,"{""n_iter"": 50}",
+parcel_disjoint,S2_Spatial,null_location_year,late_fusion,0.9372415839515688,0.8681349482985901,0.00036846867902540215,,0.61
+parcel_disjoint,S2_Spatial,null_location_year,hgb_stacker,0.9405121831738148,0.86309223051726,-0.004674249102304628,,
+parcel_disjoint,S2_Spatial,null_location_year,hgb_stacker_plus_alphaearth,0.9449989882280081,0.8836323673558614,0.015865887736296713,,
+parcel_disjoint,S2_Spatial,null_parcel_history,alone,0.3207124334794355,0.10952828178334625,-0.7582381978362184,"{""rows_with_history_val"": 0.0, ""rows_with_history_test"": 0.0}",
+parcel_disjoint,S2_Spatial,null_parcel_history,late_fusion,0.9372395513002019,0.8684132109255611,0.0006467313059964619,,0.66
+parcel_disjoint,S2_Spatial,null_parcel_history,hgb_stacker,0.9411335393011097,0.8667379273565465,-0.0010285522630181232,,
+parcel_disjoint,S2_Spatial,null_parcel_history,hgb_stacker_plus_alphaearth,0.9457573972260596,0.883328834927506,0.015562355307941367,,

@@ -1,0 +1,5 @@
+model,macro_f1_test,scenario_key,w_sentinel,w_alpha,selected_by_val
+Sentinel_std_gate,0.7998579140829005,S3_Temporal,,,
+AlphaEarth_meanstd,0.723492746742506,S3_Temporal,,,
+LateFusion_global_val_weight,0.8204221530668441,S3_Temporal,0.61,0.39,
+MetaLearner_tabm_piecewise_context,0.8302184213872502,S3_Temporal,,,True

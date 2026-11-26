@@ -1,0 +1,16 @@
+arm,scenario,auxiliary,mechanism,val_select_macro_f1,macro_f1_test,gain_vs_sentinel,info,w_sentinel
+parcel_disjoint,S3_Temporal,alphaearth,alone,0.8288231200182263,0.7094597467643623,-0.07593566497182658,{},
+parcel_disjoint,S3_Temporal,alphaearth,late_fusion,0.9243223194030394,0.8033892981469315,0.01799388641074262,,0.59
+parcel_disjoint,S3_Temporal,alphaearth,hgb_stacker,0.9270138421257048,0.8177926151429891,0.03239720340680019,,
+parcel_disjoint,S3_Temporal,null_tile_freq,alone,0.14953429865007778,0.13871268866324132,-0.6466827230729475,"{""tiles"": 18, ""unseen_tile_share_test"": 0.0}",
+parcel_disjoint,S3_Temporal,null_tile_freq,late_fusion,0.9206070476350684,0.7843382154656732,-0.0010571962705157034,,0.62
+parcel_disjoint,S3_Temporal,null_tile_freq,hgb_stacker,0.9194158212484924,0.7827203611219642,-0.0026750506142246833,,
+parcel_disjoint,S3_Temporal,null_tile_freq,hgb_stacker_plus_alphaearth,0.9269284095105629,0.8182745093395184,0.03287909760332952,,
+parcel_disjoint,S3_Temporal,null_location_year,alone,0.3191231984974955,0.23084104786469636,-0.5545543638714925,"{""n_iter"": 75}",
+parcel_disjoint,S3_Temporal,null_location_year,late_fusion,0.9209140002903962,0.786854024406451,0.0014586126702621494,,0.61
+parcel_disjoint,S3_Temporal,null_location_year,hgb_stacker,0.9238157486002875,0.7961063664308783,0.010710954694689412,,
+parcel_disjoint,S3_Temporal,null_location_year,hgb_stacker_plus_alphaearth,0.9298883338134735,0.8205878415348586,0.035192429798669767,,
+parcel_disjoint,S3_Temporal,null_parcel_history,alone,0.309030695617618,0.24998713346506385,-0.535408278271125,"{""rows_with_history_val"": 0.0, ""rows_with_history_test"": 0.0}",
+parcel_disjoint,S3_Temporal,null_parcel_history,late_fusion,0.9214149500328107,0.7873416163409219,0.0019462046047330483,,0.63
+parcel_disjoint,S3_Temporal,null_parcel_history,hgb_stacker,0.9239548974304463,0.7965961811950046,0.011200769458815762,,
+parcel_disjoint,S3_Temporal,null_parcel_history,hgb_stacker_plus_alphaearth,0.928385744074593,0.8219726933666106,0.03657728163042173,,

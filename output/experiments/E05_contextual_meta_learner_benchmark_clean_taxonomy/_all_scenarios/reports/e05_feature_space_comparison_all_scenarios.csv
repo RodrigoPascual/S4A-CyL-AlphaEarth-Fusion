@@ -1,0 +1,31 @@
+family,feature_space,macro_f1_test,context_gain,scenario_key
+Logistic,Probabilities only,0.9228807057354178,2.609537454190125e-05,S1_Regional
+Logistic,Probabilities + context,0.9229068011099596,2.609537454190125e-05,S1_Regional
+HGB,Probabilities only,0.9245722851907908,0.0002426775866033,S1_Regional
+HGB,Probabilities + context,0.924814962777394,0.0002426775866033,S1_Regional
+ExtraTrees,Probabilities only,0.923637334607065,6.52125249984703e-05,S1_Regional
+ExtraTrees,Probabilities + context,0.9237025471320636,6.52125249984703e-05,S1_Regional
+CatBoost,Probabilities only,0.9239702327183612,0.000444697558847,S1_Regional
+CatBoost,Probabilities + context,0.924414930277208,0.000444697558847,S1_Regional
+TabM,Probabilities only,0.9247892390544834,0.0007687380871631,S1_Regional
+TabM,Probabilities + context,0.9255579771416466,0.0007687380871631,S1_Regional
+Logistic,Probabilities only,0.8803904127526329,-0.0001352540834951,S2_Spatial
+Logistic,Probabilities + context,0.8802551586691377,-0.0001352540834951,S2_Spatial
+HGB,Probabilities only,0.8848101677234853,-3.5374150658129544e-05,S2_Spatial
+HGB,Probabilities + context,0.8847747935728272,-3.5374150658129544e-05,S2_Spatial
+ExtraTrees,Probabilities only,0.8821208082883081,-8.812312473627237e-05,S2_Spatial
+ExtraTrees,Probabilities + context,0.8820326851635718,-8.812312473627237e-05,S2_Spatial
+CatBoost,Probabilities only,0.8843333941839804,-0.0008492163279442,S2_Spatial
+CatBoost,Probabilities + context,0.8834841778560362,-0.0008492163279442,S2_Spatial
+TabM,Probabilities only,0.8832361689587855,-0.0012682457485529,S2_Spatial
+TabM,Probabilities + context,0.8819679232102325,-0.0012682457485529,S2_Spatial
+Logistic,Probabilities only,0.8234870795279429,3.073244199836012e-05,S3_Temporal
+Logistic,Probabilities + context,0.8235178119699412,3.073244199836012e-05,S3_Temporal
+HGB,Probabilities only,0.8349811842040621,-0.0005655320095359,S3_Temporal
+HGB,Probabilities + context,0.8344156521945262,-0.0005655320095359,S3_Temporal
+ExtraTrees,Probabilities only,0.8274918106092304,-0.0004019709106219,S3_Temporal
+ExtraTrees,Probabilities + context,0.8270898396986084,-0.0004019709106219,S3_Temporal
+CatBoost,Probabilities only,0.8312652024896183,-0.0005546216625371,S3_Temporal
+CatBoost,Probabilities + context,0.8307105808270812,-0.0005546216625371,S3_Temporal
+TabM,Probabilities only,0.8397251557624074,-0.0095067343751571,S3_Temporal
+TabM,Probabilities + context,0.8302184213872502,-0.0095067343751571,S3_Temporal

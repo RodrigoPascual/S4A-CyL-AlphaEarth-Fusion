@@ -1,0 +1,16 @@
+arm,scenario,auxiliary,mechanism,val_select_macro_f1,macro_f1_test,gain_vs_sentinel,info,w_sentinel
+parcel_disjoint,S1_Regional,alphaearth,alone,0.844324230765317,0.806166863255559,-0.10470454741633384,{},
+parcel_disjoint,S1_Regional,alphaearth,late_fusion,0.9347586319818445,0.9157123658999448,0.004840955228051946,,0.56
+parcel_disjoint,S1_Regional,alphaearth,hgb_stacker,0.9374745427868512,0.9193443295628028,0.008472918890909953,,
+parcel_disjoint,S1_Regional,null_tile_freq,alone,0.153018935024159,0.14171845914537023,-0.7691529515265225,"{""tiles"": 18, ""unseen_tile_share_test"": 0.0}",
+parcel_disjoint,S1_Regional,null_tile_freq,late_fusion,0.9316869566836316,0.9119963487042242,0.0011249380323313796,,0.55
+parcel_disjoint,S1_Regional,null_tile_freq,hgb_stacker,0.9303349763769717,0.9113819138087946,0.0005105031369018187,,
+parcel_disjoint,S1_Regional,null_tile_freq,hgb_stacker_plus_alphaearth,0.9379128236865159,0.9194471220407904,0.008575711368897565,,
+parcel_disjoint,S1_Regional,null_location_year,alone,0.30950979918320365,0.2751828202737166,-0.6356885903981762,"{""n_iter"": 87}",
+parcel_disjoint,S1_Regional,null_location_year,late_fusion,0.9318454480088112,0.9123690219744327,0.0014976113025398918,,0.63
+parcel_disjoint,S1_Regional,null_location_year,hgb_stacker,0.9348550798499297,0.9140772897859929,0.0032058791141000853,,
+parcel_disjoint,S1_Regional,null_location_year,hgb_stacker_plus_alphaearth,0.9387281969443617,0.9200771130475071,0.009205702375614244,,
+parcel_disjoint,S1_Regional,null_parcel_history,alone,0.307699530863763,0.25835196474409694,-0.6525194459277959,"{""rows_with_history_val"": 0.0, ""rows_with_history_test"": 0.0}",
+parcel_disjoint,S1_Regional,null_parcel_history,late_fusion,0.9323577815307692,0.9125300166597905,0.0016586059878976878,,0.59
+parcel_disjoint,S1_Regional,null_parcel_history,hgb_stacker,0.934910713407227,0.9134142600558052,0.00254284938391236,,
+parcel_disjoint,S1_Regional,null_parcel_history,hgb_stacker_plus_alphaearth,0.9404051296057403,0.9197428572727719,0.00887144660087913,,

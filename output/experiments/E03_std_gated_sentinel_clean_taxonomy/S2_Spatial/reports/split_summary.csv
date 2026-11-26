@@ -1,0 +1,4 @@
+n_rows,n_unique_parcel_year,n_classes,n_unique_parcels,n_years,n_tiles,scenario_key,scenario_name,split,sent_mean_cols,sent_std_cols,alph_mean_cols,alph_std_cols
+2508662,2508662,66,950367,5,18,S2_Spatial,Escenario_2_Spatial,train,156,156,64,64
+1025652,1025652,68,684682,5,18,S2_Spatial,Escenario_2_Spatial,val,156,156,64,64
+1691299,1691299,67,465359,5,11,S2_Spatial,Escenario_2_Spatial,test,156,156,64,64

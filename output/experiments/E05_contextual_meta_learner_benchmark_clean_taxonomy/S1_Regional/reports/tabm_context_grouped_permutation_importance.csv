@@ -1,0 +1,6 @@
+scenario_key,feature_group,importance_mean_macro_f1_drop,importance_std,baseline_macro_f1,n_features,n_audit_rows,model
+S1_Regional,Sentinel class probabilities,0.6403296221994038,0.003548126454704925,0.9237705201609842,10,30000,TabM context
+S1_Regional,AlphaEarth class probabilities,0.29330381185623416,0.0018836135727200998,0.9237705201609842,10,30000,TabM context
+S1_Regional,Classwise expert differences,0.0004156155123836158,0.00021101312134658157,0.9237705201609842,10,30000,TabM context
+S1_Regional,"Confidence, margin and entropy",7.638640601714819e-06,5.4428015306973165e-05,0.9237705201609842,9,30000,TabM context
+S1_Regional,Parcel and uncertainty context,-3.965498190033889e-05,0.000670539656069391,0.9237705201609842,7,30000,TabM context

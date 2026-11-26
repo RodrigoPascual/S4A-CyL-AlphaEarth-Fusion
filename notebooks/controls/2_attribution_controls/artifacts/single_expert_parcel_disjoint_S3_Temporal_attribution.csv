@@ -1,0 +1,2 @@
+arm,scenario,stacking_gain,recalibration_gain,alphaearth_gain,alphaearth_gain_lo,alphaearth_gain_hi,n_boot,alphaearth_share_of_stacking_gain
+parcel_disjoint,S3_Temporal,0.03239720340680019,-0.004380800021795528,0.03677800342859572,0.03579099396048388,0.037812423389603986,1000,1.1352215488104753

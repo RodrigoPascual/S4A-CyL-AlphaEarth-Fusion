@@ -1,0 +1,4 @@
+variant,w_sentinel,w_alpha,macro_f1_val,macro_f1_test,scenario_key,alpha_macro_f1_test,sentinel_macro_f1_test,delta_latefusion_vs_sentinel,loss_strategy,balanced_training,train_rows_fit,delta_latefusion_vs_baseline_alpha_variant,selected_alpha_variant_by_val
+alpha_focal_unweighted_full,0.6,0.4,0.9205038000689216,0.9210136709481228,S1_Regional,0.8041266205678097,0.9154989736958262,0.0055146972522965,focal_unweighted,False,2684147,0.0012326056823351,True
+alpha_focal_unweighted_full,0.5700000000000001,0.4299999999999999,0.9175746728641744,0.8804869611387407,S2_Spatial,0.7543596261332495,0.8703292763149504,0.0101576848237903,focal_unweighted,False,2431074,0.0004489172946735,True
+alpha_focal_unweighted_full,0.59,0.41,0.9263460988761092,0.8209041001434072,S3_Temporal,0.7152714705954331,0.7998579140829005,0.0210461860605066,focal_unweighted,False,2873794,0.0010587211606415,True

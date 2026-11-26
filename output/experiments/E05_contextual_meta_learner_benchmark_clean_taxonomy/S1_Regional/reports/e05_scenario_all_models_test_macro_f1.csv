@@ -1,0 +1,17 @@
+candidate,display_model,macro_f1_test,selected_by_val,scenario_key
+alphaearth_expert,AlphaEarth expert,0.8159449297381096,False,S1_Regional
+logit_probs_balanced,Logit probs balanced,0.9023551566587505,False,S1_Regional
+logit_context_balanced,Logit context balanced,0.902538504698447,False,S1_Regional
+sentinel_expert,Sentinel expert,0.9154989736958262,False,S1_Regional
+global_late_fusion,Global late fusion,0.9210131380429998,False,S1_Regional
+logit_probs_plain,Logit probs,0.9228807057354178,False,S1_Regional
+logit_context_plain,Logit + context,0.9229068011099597,False,S1_Regional
+extratrees_probs,ExtraTrees probs,0.923637334607065,False,S1_Regional
+extratrees_context,ExtraTrees + context,0.9237025471320635,False,S1_Regional
+catboost_probs,CatBoost probs,0.9239702327183611,False,S1_Regional
+catboost_context,CatBoost + context,0.9244149302772081,False,S1_Regional
+hgb_raw_probs,HGB raw probs,0.9245417656080074,False,S1_Regional
+hgb_probs,HGB engineered probs,0.9245722851907907,False,S1_Regional
+tabm_piecewise_probs,TabM probs,0.9247892390544834,False,S1_Regional
+hgb_context,HGB + context,0.9248149627773941,False,S1_Regional
+tabm_piecewise_context,TabM + context,0.9255579771416466,True,S1_Regional

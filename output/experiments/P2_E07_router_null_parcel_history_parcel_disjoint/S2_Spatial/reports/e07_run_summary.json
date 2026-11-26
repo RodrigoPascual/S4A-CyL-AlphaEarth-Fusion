@@ -1,0 +1,40 @@
+{
+  "scenario_key": "S2_Spatial",
+  "selected_overall": "direct_context",
+  "selected_router": "regularized_context",
+  "best_regularized_grid_candidate": "regularized_context_drop0.40_pen0.010",
+  "global_late_fusion_sentinel_weight": 0.66,
+  "config": {
+    "experiment_name": "P2_E07_router_null_parcel_history_parcel_disjoint",
+    "e05_experiment_name": "P2_E05_null_parcel_history_parcel_disjoint",
+    "meta_select_size": 0.3,
+    "seed": 42,
+    "batch_size": 8192,
+    "max_epochs": 80,
+    "patience": 12,
+    "hidden_dims": [
+      128,
+      64
+    ],
+    "network_dropout": 0.15,
+    "regularized_dropout_values": [
+      0.1,
+      0.25,
+      0.4
+    ],
+    "regularized_penalty_values": [
+      0.0,
+      0.01,
+      0.03
+    ],
+    "high_confidence_threshold": 0.9,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "max_meta_fit_rows": 0,
+    "max_meta_select_rows": 0,
+    "max_test_rows": 0,
+    "bootstrap_iterations": 500,
+    "save_full_predictions": true,
+    "device": "cuda"
+  }
+}

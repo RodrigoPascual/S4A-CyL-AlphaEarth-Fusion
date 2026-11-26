@@ -1,0 +1,26 @@
+[
+  {
+    "scenario_key": "S3_Temporal",
+    "pair": "train_vs_val",
+    "parcel_year_overlap": 0,
+    "parcel_id_overlap": 535956,
+    "patch_name_overlap": 2059,
+    "tile_overlap": 18
+  },
+  {
+    "scenario_key": "S3_Temporal",
+    "pair": "train_vs_test",
+    "parcel_year_overlap": 0,
+    "parcel_id_overlap": 831898,
+    "patch_name_overlap": 0,
+    "tile_overlap": 18
+  },
+  {
+    "scenario_key": "S3_Temporal",
+    "pair": "val_vs_test",
+    "parcel_year_overlap": 0,
+    "parcel_id_overlap": 405289,
+    "patch_name_overlap": 0,
+    "tile_overlap": 18
+  }
+]

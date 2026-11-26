@@ -1,0 +1,6 @@
+arm,scenario,candidate,val_select_macro_f1,macro_f1_test,temperature,bias,selected_config,e05_macro_f1_test
+size_matched_leaky,S1_Regional,sentinel_expert,0.9305120157296466,0.9132998482783428,,,,
+size_matched_leaky,S1_Regional,sentinel_temperature_bias,0.9295444203154981,0.9129085356469051,0.9281591412769626,"[0.0, 0.0117, 0.6584, 0.8172, -0.0568, -0.1372, 0.2123, 0.4727, 0.5217, 0.9217]",,
+size_matched_leaky,S1_Regional,sentinel_threshold_bias,0.9317043346786329,0.9141458810104224,,"[0.25, 0.25, 0.45, -0.05, 0.05, -0.3, -0.9, -0.75, -0.25, -0.0]",,
+size_matched_leaky,S1_Regional,hgb_sentinel_only,0.9299338224007183,0.9127606747559742,,,"{""l2_regularization"": 2.0, ""learning_rate"": 0.03, ""max_iter"": 260, ""max_leaf_nodes"": 127, ""min_samples_leaf"": 50}",
+size_matched_leaky,S1_Regional,hgb_probs_check,,0.920407929823767,,,"{""l2_regularization"": 1.0, ""learning_rate"": 0.04, ""max_iter"": 220, ""max_leaf_nodes"": 63, ""min_samples_leaf"": 30}",0.920407929823767

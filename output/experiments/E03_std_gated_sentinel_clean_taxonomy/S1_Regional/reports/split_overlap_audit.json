@@ -1,0 +1,26 @@
+[
+  {
+    "scenario_key": "S1_Regional",
+    "pair": "train_vs_val",
+    "parcel_year_overlap": 0,
+    "parcel_id_overlap": 603927,
+    "patch_name_overlap": 2092,
+    "tile_overlap": 18
+  },
+  {
+    "scenario_key": "S1_Regional",
+    "pair": "train_vs_test",
+    "parcel_year_overlap": 0,
+    "parcel_id_overlap": 603420,
+    "patch_name_overlap": 2120,
+    "tile_overlap": 18
+  },
+  {
+    "scenario_key": "S1_Regional",
+    "pair": "val_vs_test",
+    "parcel_year_overlap": 0,
+    "parcel_id_overlap": 422584,
+    "patch_name_overlap": 1092,
+    "tile_overlap": 18
+  }
+]

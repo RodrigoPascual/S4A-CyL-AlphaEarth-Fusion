@@ -1,0 +1,26 @@
+[
+  {
+    "scenario_key": "S2_Spatial",
+    "pair": "train_vs_val",
+    "parcel_year_overlap": 0,
+    "parcel_id_overlap": 532502,
+    "patch_name_overlap": 1572,
+    "tile_overlap": 18
+  },
+  {
+    "scenario_key": "S2_Spatial",
+    "pair": "train_vs_test",
+    "parcel_year_overlap": 0,
+    "parcel_id_overlap": 3783,
+    "patch_name_overlap": 1857,
+    "tile_overlap": 11
+  },
+  {
+    "scenario_key": "S2_Spatial",
+    "pair": "val_vs_test",
+    "parcel_year_overlap": 0,
+    "parcel_id_overlap": 1509,
+    "patch_name_overlap": 685,
+    "tile_overlap": 11
+  }
+]

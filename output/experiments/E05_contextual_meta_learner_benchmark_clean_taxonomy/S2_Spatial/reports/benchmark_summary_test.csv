@@ -1,0 +1,5 @@
+model,macro_f1_test,scenario_key,w_sentinel,w_alpha,selected_by_val
+Sentinel_std_gate,0.8703292763149504,S2_Spatial,,,
+AlphaEarth_meanstd,0.7656436311591399,S2_Spatial,,,
+LateFusion_global_val_weight,0.8807085929542033,S2_Spatial,0.6,0.4,
+MetaLearner_tabm_piecewise_context,0.8819679232102325,S2_Spatial,,,True

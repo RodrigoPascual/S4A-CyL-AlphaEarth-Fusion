@@ -1,0 +1,2 @@
+scenario_key,model,macro_f1_test,accuracy_test
+S2_Spatial,Sentinel_fixed,0.8703292763149504,0.8996931687351611

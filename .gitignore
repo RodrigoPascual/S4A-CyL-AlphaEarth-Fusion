@@ -1,0 +1,28 @@
+# data and heavy outputs are not versioned
+/data/
+output/**/models/
+output/**/checkpoints/
+output/**/predictions/
+output/**/diagnostics/
+output/canonical_campaigns/
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.pkl
+*.cbm
+*.csv.gz
+
+# Python and notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+*_executed.ipynb
+
+# OS and editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

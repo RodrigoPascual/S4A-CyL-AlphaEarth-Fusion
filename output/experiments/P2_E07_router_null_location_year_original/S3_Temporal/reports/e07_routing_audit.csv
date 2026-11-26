@@ -1,0 +1,5 @@
+scenario_key,candidate,n_routable,n_routed_correctly,routing_accuracy,mean_alpha_gate,rescued_from_sentinel,harmed_vs_sentinel
+S3_Temporal,dynamic_probs,408977,369323,0.9030410023057531,0.04465332254767418,6298,3245
+S3_Temporal,dynamic_context,408977,369086,0.9024615076153427,0.04258454591035843,5741,3161
+S3_Temporal,regularized_context,408977,369061,0.9024003794834429,0.04153966158628464,5562,3115
+S3_Temporal,regularized_probs,408977,368411,0.9008110480540471,0.040229104459285736,4769,2750

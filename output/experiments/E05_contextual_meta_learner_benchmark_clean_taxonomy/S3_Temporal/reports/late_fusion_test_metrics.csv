@@ -1,0 +1,2 @@
+experiment,scenario_key,scenario_name,feature_set,target_col,top_k,w_sentinel_from_val,w_alpha_from_val,macro_f1_val_at_weight,macro_f1_test,weighted_f1_test,accuracy_test,kappa_test
+E05_contextual_meta_learner_benchmark_clean_taxonomy,S3_Temporal,Escenario_3_Temporal,sentinel_std_gate_alpha_meanstd_meta_stacking,label_original_meta_sent,10,0.61,0.39,0.9263625619587647,0.8204221530668441,0.8483996761642009,0.8495565821680512,0.8039478791287962

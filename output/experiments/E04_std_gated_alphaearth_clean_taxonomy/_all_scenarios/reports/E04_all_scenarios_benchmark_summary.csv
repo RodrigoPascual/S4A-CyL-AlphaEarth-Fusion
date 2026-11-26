@@ -1,0 +1,10 @@
+model,macro_f1_test,scenario_key,w_sentinel,w_alpha,scenario_name
+Sentinel_std_gate,0.9162008011587428,S1_Regional,,,Escenario_1_Regional
+AlphaEarth_std_gate,0.8148116654017171,S1_Regional,,,Escenario_1_Regional
+LateFusion_val_weight,0.9208614648789072,S1_Regional,0.6,0.4,Escenario_1_Regional
+Sentinel_std_gate,0.8680880036408152,S2_Spatial,,,Escenario_2_Spatial
+AlphaEarth_std_gate,0.7627595009518842,S2_Spatial,,,Escenario_2_Spatial
+LateFusion_val_weight,0.8785150423455017,S2_Spatial,0.6,0.4,Escenario_2_Spatial
+Sentinel_std_gate,0.7983284118157257,S3_Temporal,,,Escenario_3_Temporal
+AlphaEarth_std_gate,0.7236350281019663,S3_Temporal,,,Escenario_3_Temporal
+LateFusion_val_weight,0.8205100824479196,S3_Temporal,0.59,0.41,Escenario_3_Temporal

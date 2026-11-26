@@ -1,0 +1,6 @@
+variant,loss_strategy,balanced_training,max_balanced_per_class,interpretation
+focal_smoothed_weighted_full,focal_smoothed_weighted,False,,Current Sentinel baseline: focal loss with smoothed class weights on the natural train distribution.
+cross_entropy_unweighted_full,cross_entropy_unweighted,False,,No class reweighting; tests whether the natural prior dominates minority crops.
+cross_entropy_weighted_full,cross_entropy_weighted,False,,Class-weighted cross entropy on the full train distribution.
+focal_unweighted_full,focal_unweighted,False,,Focal loss without class weights; isolates hard-example emphasis from explicit balancing.
+focal_smoothed_weighted_balanced_subset,focal_smoothed_weighted,True,250000.0,"Under-sampled class-balanced train subset, evaluated on the original unbalanced validation and test sets."

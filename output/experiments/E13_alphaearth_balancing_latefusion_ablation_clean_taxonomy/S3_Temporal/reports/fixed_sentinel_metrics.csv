@@ -1,0 +1,2 @@
+scenario_key,model,macro_f1_test,accuracy_test
+S3_Temporal,Sentinel_fixed,0.7998579140829005,0.8390377158760411

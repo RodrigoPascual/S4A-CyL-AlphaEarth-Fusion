@@ -1,0 +1,17 @@
+candidate,display_model,macro_f1_test,selected_by_val,scenario_key
+alphaearth_expert,AlphaEarth expert,0.7656436311591399,False,S2_Spatial
+logit_probs_balanced,Logit probs balanced,0.857465539195893,False,S2_Spatial
+logit_context_balanced,Logit context balanced,0.8580344536078808,False,S2_Spatial
+sentinel_expert,Sentinel expert,0.8703292763149504,False,S2_Spatial
+logit_context_plain,Logit + context,0.8802551586691377,False,S2_Spatial
+logit_probs_plain,Logit probs,0.8803904127526329,False,S2_Spatial
+global_late_fusion,Global late fusion,0.8807085929542033,False,S2_Spatial
+tabm_piecewise_context,TabM + context,0.8819679232102325,True,S2_Spatial
+extratrees_context,ExtraTrees + context,0.8820326851635718,False,S2_Spatial
+extratrees_probs,ExtraTrees probs,0.8821208082883081,False,S2_Spatial
+tabm_piecewise_probs,TabM probs,0.8832361689587855,False,S2_Spatial
+catboost_context,CatBoost + context,0.8834841778560362,False,S2_Spatial
+catboost_probs,CatBoost probs,0.8843333941839804,False,S2_Spatial
+hgb_context,HGB + context,0.8847747935728272,False,S2_Spatial
+hgb_probs,HGB engineered probs,0.8848101677234853,False,S2_Spatial
+hgb_raw_probs,HGB raw probs,0.8853288988097308,False,S2_Spatial

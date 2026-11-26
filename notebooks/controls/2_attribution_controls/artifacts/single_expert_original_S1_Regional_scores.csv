@@ -1,0 +1,6 @@
+arm,scenario,candidate,val_select_macro_f1,macro_f1_test,temperature,bias,selected_config,e05_macro_f1_test
+original,S1_Regional,sentinel_expert,0.9155722313571308,0.9154989736958262,,,,
+original,S1_Regional,sentinel_temperature_bias,0.9151287381808373,0.9151681709521281,0.8347348881182953,"[0.0, 0.041, 0.4586, 0.5763, -0.2563, -0.1704, 0.7308, 0.5397, 0.7775, 0.1984]",,
+original,S1_Regional,sentinel_threshold_bias,0.9188015150401508,0.9181151243937672,,"[0.4, 0.45, 0.25, -0.55, 0.05, -0.15, 0.1, -0.6, -0.7, -1.05]",,
+original,S1_Regional,hgb_sentinel_only,0.9177254263719451,0.9149316429164747,,,"{""l2_regularization"": 0.0, ""learning_rate"": 0.03, ""max_iter"": 220, ""max_leaf_nodes"": 31, ""min_samples_leaf"": 20}",
+original,S1_Regional,hgb_probs_check,,0.9245722851907907,,,"{""l2_regularization"": 2.0, ""learning_rate"": 0.03, ""max_iter"": 260, ""max_leaf_nodes"": 127, ""min_samples_leaf"": 50}",0.9245722851907908

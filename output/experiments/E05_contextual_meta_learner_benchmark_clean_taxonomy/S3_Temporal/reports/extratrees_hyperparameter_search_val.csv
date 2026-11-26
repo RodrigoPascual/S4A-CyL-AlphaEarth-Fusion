@@ -1,0 +1,7 @@
+scenario_key,feature_space,candidate,config_id,val_select_macro_f1,fit_rows,n_estimators,max_depth,max_features,min_samples_leaf
+S3_Temporal,probs,extratrees_probs,1,0.9279305638407992,400000,240,22.0,sqrt,2
+S3_Temporal,probs,extratrees_probs,2,0.9271747837283225,400000,240,28.0,0.7,2
+S3_Temporal,probs,extratrees_probs,3,0.9274530260220393,400000,300,,0.7,5
+S3_Temporal,context,extratrees_context,1,0.9284355693722214,400000,240,22.0,sqrt,2
+S3_Temporal,context,extratrees_context,2,0.9281049781861622,400000,240,28.0,0.7,2
+S3_Temporal,context,extratrees_context,3,0.927742205501311,400000,300,,0.7,5

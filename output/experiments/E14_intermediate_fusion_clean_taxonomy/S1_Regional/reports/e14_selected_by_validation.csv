@@ -1,0 +1,2 @@
+experiment,scenario_key,variant,best_val_macro_f1,macro_f1_val,macro_f1_test,weighted_f1_test,accuracy_test,kappa_test,train_rows,val_rows,test_rows
+E14_intermediate_fusion_clean_taxonomy,S1_Regional,film_gated_intermediate,0.9129880501051115,0.9129880501051115,0.9132645323813247,0.9306920772087424,0.9300325782917249,0.9072336456279843,2684147,1093672,1146162

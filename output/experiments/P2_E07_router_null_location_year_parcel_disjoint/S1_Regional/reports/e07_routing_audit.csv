@@ -1,0 +1,5 @@
+scenario_key,candidate,n_routable,n_routed_correctly,routing_accuracy,mean_alpha_gate,rescued_from_sentinel,harmed_vs_sentinel
+S1_Regional,dynamic_probs,584048,555174,0.950562282552119,0.026317812502384186,2965,2202
+S1_Regional,regularized_context,584048,555090,0.9504184587568145,0.02605488896369934,2926,2127
+S1_Regional,dynamic_context,584048,555033,0.9503208640385722,0.026081636548042297,2794,2073
+S1_Regional,regularized_probs,584048,555013,0.9502866202777854,0.024960733950138092,2510,1894

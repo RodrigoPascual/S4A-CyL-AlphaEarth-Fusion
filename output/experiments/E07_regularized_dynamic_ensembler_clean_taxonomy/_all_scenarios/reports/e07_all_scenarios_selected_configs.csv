@@ -1,0 +1,4 @@
+scenario_key,selected_overall,selected_router,best_regularized_grid_candidate,global_late_fusion_sentinel_weight
+S1_Regional,direct_context,dynamic_probs,regularized_context_drop0.10_pen0.000,0.59
+S2_Spatial,direct_context,dynamic_context,regularized_context_drop0.40_pen0.010,0.6
+S3_Temporal,direct_context,dynamic_probs,regularized_context_drop0.40_pen0.000,0.61

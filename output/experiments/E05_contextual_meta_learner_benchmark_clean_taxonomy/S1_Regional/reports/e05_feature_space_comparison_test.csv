@@ -1,0 +1,11 @@
+family,feature_space,macro_f1_test,context_gain,scenario_key
+Logistic,Probabilities only,0.9228807057354178,2.609537454190125e-05,S1_Regional
+Logistic,Probabilities + context,0.9229068011099597,2.609537454190125e-05,S1_Regional
+HGB,Probabilities only,0.9245722851907907,0.00024267758660334593,S1_Regional
+HGB,Probabilities + context,0.9248149627773941,0.00024267758660334593,S1_Regional
+ExtraTrees,Probabilities only,0.923637334607065,6.52125249984703e-05,S1_Regional
+ExtraTrees,Probabilities + context,0.9237025471320635,6.52125249984703e-05,S1_Regional
+CatBoost,Probabilities only,0.9239702327183611,0.0004446975588470181,S1_Regional
+CatBoost,Probabilities + context,0.9244149302772081,0.0004446975588470181,S1_Regional
+TabM,Probabilities only,0.9247892390544834,0.0007687380871631566,S1_Regional
+TabM,Probabilities + context,0.9255579771416466,0.0007687380871631566,S1_Regional

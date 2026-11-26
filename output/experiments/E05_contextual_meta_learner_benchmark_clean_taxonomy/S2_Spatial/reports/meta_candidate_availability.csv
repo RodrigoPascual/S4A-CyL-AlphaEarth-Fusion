@@ -1,0 +1,15 @@
+candidate,requested,available,status
+tabm_piecewise_context,True,True,completed
+hgb_context,True,True,completed
+tabm_piecewise_probs,True,True,completed
+hgb_raw_probs,True,True,completed
+hgb_probs,True,True,completed
+catboost_probs,True,True,completed
+catboost_context,True,True,completed
+extratrees_context,True,True,completed
+extratrees_probs,True,True,completed
+logit_probs_plain,True,True,completed
+logit_context_plain,True,True,completed
+global_late_fusion,True,True,completed
+logit_context_balanced,True,True,completed
+logit_probs_balanced,True,True,completed

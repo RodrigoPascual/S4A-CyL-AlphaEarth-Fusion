@@ -1,0 +1,7 @@
+scenario_key,feature_space,candidate,config_id,val_select_macro_f1,selected_iterations,depth,learning_rate,l2_leaf_reg
+S1_Regional,probs,catboost_probs,1,0.9242913896448464,630,6,0.05,5.0
+S1_Regional,probs,catboost_probs,2,0.9247195052548604,479,8,0.05,5.0
+S1_Regional,probs,catboost_probs,3,0.9243967441446163,502,8,0.03,8.0
+S1_Regional,context,catboost_context,1,0.9243680871011604,617,6,0.05,5.0
+S1_Regional,context,catboost_context,2,0.9249483954715222,656,8,0.05,5.0
+S1_Regional,context,catboost_context,3,0.9244313946269443,670,8,0.03,8.0

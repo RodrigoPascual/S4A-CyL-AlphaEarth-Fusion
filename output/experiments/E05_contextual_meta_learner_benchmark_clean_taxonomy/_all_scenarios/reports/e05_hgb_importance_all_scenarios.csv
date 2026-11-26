@@ -1,0 +1,139 @@
+scenario_key,feature,display_feature,importance_mean_macro_f1_drop,importance_std,n_audit_rows,n_repeats,rank
+S1_Regional,alpha_prob_6,AlphaEarth P(Grapes),0.075176642601038,0.0003754576082683,75000,3,1
+S1_Regional,sent_prob_4,Sentinel P(Oats),0.0747973284091528,0.0001954127671233,75000,3,2
+S1_Regional,sent_prob_5,Sentinel P(Rye),0.0708356574174853,0.0010898762836817,75000,3,3
+S1_Regional,alpha_prob_3,AlphaEarth P(Maize),0.0651207457874299,0.000551448181769,75000,3,4
+S1_Regional,sent_prob_1,Sentinel P(Barley),0.0648976520113216,0.0012634083565875,75000,3,5
+S1_Regional,sent_prob_8,Sentinel P(Rapeseed),0.0637380051895167,0.0010530330063153,75000,3,6
+S1_Regional,sent_prob_9,Sentinel P(Potatoes),0.0583521238857037,0.0013432543436908,75000,3,7
+S1_Regional,sent_prob_7,Sentinel P(Peas),0.054402763214945,0.0014757667366513,75000,3,8
+S1_Regional,sent_prob_0,Sentinel P(Wheat),0.0525133663751229,0.0005115244648465,75000,3,9
+S1_Regional,sent_prob_2,Sentinel P(Sunflower),0.0250012174524814,0.0007149184535885,75000,3,10
+S1_Regional,sent_prob_6,Sentinel P(Grapes),0.01422562686849,0.000464697964511,75000,3,11
+S1_Regional,alpha_prob_8,AlphaEarth P(Rapeseed),0.0123368121295158,0.0006193513915293,75000,3,12
+S1_Regional,alpha_prob_7,AlphaEarth P(Peas),0.0098447543296771,0.0004272613815682,75000,3,13
+S1_Regional,alpha_prob_2,AlphaEarth P(Sunflower),0.007194119459007,0.0003619213339073,75000,3,14
+S1_Regional,alpha_prob_5,AlphaEarth P(Rye),0.005931575160512,0.0004524311148489,75000,3,15
+S1_Regional,alpha_prob_4,AlphaEarth P(Oats),0.0051935790041116,0.0002423852049171,75000,3,16
+S1_Regional,sent_prob_3,Sentinel P(Maize),0.0028393128159038,0.0001895235900167,75000,3,17
+S1_Regional,alpha_prob_9,AlphaEarth P(Potatoes),0.0022913650759757,0.0001219452142658,75000,3,18
+S1_Regional,alpha_prob_1,AlphaEarth P(Barley),0.0017421545934674,0.0001895581224021,75000,3,19
+S1_Regional,alpha_prob_0,AlphaEarth P(Wheat),0.0013753327268362,0.0007401690298173,75000,3,20
+S1_Regional,sent_entropy,Sentinel entropy,0.001214134084658,0.0004431124322363,75000,3,21
+S1_Regional,prob_diff_3,Delta P Alpha-Sentinel(Maize),0.0005459063849733,0.0002133119218784,75000,3,22
+S1_Regional,alpha_entropy,AlphaEarth entropy,0.0004047745513895,0.000158149651587,75000,3,23
+S1_Regional,alpha_conf,AlphaEarth confidence,0.0004039301644557,0.0001449355276314,75000,3,24
+S1_Regional,entropy_gap_alpha_minus_sent,Entropy gap (Alpha - Sentinel),0.0003955819533704,0.0001758758197121,75000,3,25
+S1_Regional,sent_std_mean_all,Sentinel mean STD,0.0003568281255676,0.0001734923599064,75000,3,26
+S1_Regional,dominant_pixel_share,Dominant-fragment pixel share,0.000340461993621,0.0001277128125045,75000,3,27
+S1_Regional,experts_agree,Experts agree,0.0002658611156291,4.931166676025262e-05,75000,3,28
+S1_Regional,prob_diff_5,Delta P Alpha-Sentinel(Rye),0.0002077957772292,0.0001221563776262,75000,3,29
+S1_Regional,prob_diff_4,Delta P Alpha-Sentinel(Oats),0.0001627689981716,4.608303400496051e-05,75000,3,30
+S1_Regional,alpha_margin,AlphaEarth top-2 margin,0.0001558781211144,8.415626966961788e-05,75000,3,31
+S1_Regional,alph_std_max_all,AlphaEarth maximum STD,0.0001301452962739,0.000139718101256,75000,3,32
+S1_Regional,log1p_parcel_pixels,log(1 + parcel pixels),0.0001151567431738,0.0003466160505998,75000,3,33
+S1_Regional,prob_diff_0,Delta P Alpha-Sentinel(Wheat),7.674055131727069e-05,0.0002005320899602,75000,3,34
+S1_Regional,prob_diff_7,Delta P Alpha-Sentinel(Peas),6.201825224205759e-05,2.8570084676727624e-05,75000,3,35
+S1_Regional,prob_diff_8,Delta P Alpha-Sentinel(Rapeseed),5.795007923892204e-05,8.61219205663839e-05,75000,3,36
+S1_Regional,prob_diff_6,Delta P Alpha-Sentinel(Grapes),1.9268841307688397e-05,0.0001638799417731,75000,3,37
+S1_Regional,conf_gap_alpha_minus_sent,Confidence gap (Alpha - Sentinel),1.5070410195920184e-05,8.80372658890042e-05,75000,3,38
+S1_Regional,is_reconstructed,Reconstructed parcel indicator,-9.763777601793736e-06,5.904299006769196e-05,75000,3,39
+S1_Regional,prob_diff_2,Delta P Alpha-Sentinel(Sunflower),-1.64213801068606e-05,0.0001798436724237,75000,3,40
+S1_Regional,prob_diff_9,Delta P Alpha-Sentinel(Potatoes),-1.9315101532598373e-05,3.622990730544736e-05,75000,3,41
+S1_Regional,sent_std_max_all,Sentinel maximum STD,-3.4124223526369825e-05,8.346816016657502e-05,75000,3,42
+S1_Regional,prob_diff_1,Delta P Alpha-Sentinel(Barley),-7.836594163005788e-05,0.0001518262070488,75000,3,43
+S1_Regional,alph_std_mean_all,AlphaEarth mean STD,-0.0001584050599828,0.0001656310649303,75000,3,44
+S1_Regional,sent_conf,Sentinel confidence,-0.0002262806212403,0.0002125336804353,75000,3,45
+S1_Regional,sent_margin,Sentinel top-2 margin,-0.0002599495710079,9.832161695113076e-05,75000,3,46
+S2_Spatial,sent_prob_9,Sentinel P(Potatoes),0.0928623779845223,0.0003730102565685,75000,3,1
+S2_Spatial,sent_prob_7,Sentinel P(Rapeseed),0.0744212214191078,0.0001759195033748,75000,3,2
+S2_Spatial,alpha_prob_9,AlphaEarth P(Potatoes),0.0732940983597471,0.0007603379608932,75000,3,3
+S2_Spatial,sent_prob_8,Sentinel P(Peas),0.0706117398002963,0.0001232354799598,75000,3,4
+S2_Spatial,sent_prob_4,Sentinel P(Oats),0.0687894832548096,0.0005485693591555,75000,3,5
+S2_Spatial,sent_prob_5,Sentinel P(Rye),0.0658658501958673,0.0005045611376292,75000,3,6
+S2_Spatial,sent_prob_0,Sentinel P(Wheat),0.060879680205744,0.0002046042577539,75000,3,7
+S2_Spatial,sent_prob_1,Sentinel P(Barley),0.058940392549349,0.0009986891477369,75000,3,8
+S2_Spatial,alpha_prob_6,AlphaEarth P(Grapes),0.0547295071237747,0.0010185198138774,75000,3,9
+S2_Spatial,alpha_prob_3,AlphaEarth P(Maize),0.0524080420676682,0.0004123065074989,75000,3,10
+S2_Spatial,sent_prob_2,Sentinel P(Sunflower),0.0354953741213246,0.0014233616428958,75000,3,11
+S2_Spatial,sent_prob_6,Sentinel P(Grapes),0.0175995788178555,0.0004154795989339,75000,3,12
+S2_Spatial,alpha_prob_2,AlphaEarth P(Sunflower),0.0136984539532994,0.000404824035193,75000,3,13
+S2_Spatial,alpha_prob_4,AlphaEarth P(Oats),0.0070144577284206,0.0003720701391879,75000,3,14
+S2_Spatial,alpha_prob_5,AlphaEarth P(Rye),0.0058357584110683,0.0001447885244063,75000,3,15
+S2_Spatial,alpha_prob_8,AlphaEarth P(Peas),0.0045763192402602,0.0002983923821706,75000,3,16
+S2_Spatial,alpha_prob_7,AlphaEarth P(Rapeseed),0.0045746887411485,0.0003840655948147,75000,3,17
+S2_Spatial,alpha_prob_0,AlphaEarth P(Wheat),0.0031701424567767,0.0003933952039177,75000,3,18
+S2_Spatial,alpha_prob_1,AlphaEarth P(Barley),0.0028017101788473,0.0005025053545575,75000,3,19
+S2_Spatial,sent_prob_3,Sentinel P(Maize),0.0019119832724298,0.0003303708185482,75000,3,20
+S2_Spatial,log1p_parcel_pixels,log(1 + parcel pixels),0.0008576951860342,3.235503344051935e-05,75000,3,21
+S2_Spatial,sent_entropy,Sentinel entropy,0.0007253289336166,0.0003236031861548,75000,3,22
+S2_Spatial,sent_std_mean_all,Sentinel mean STD,0.0007069920550843,0.0002030649914237,75000,3,23
+S2_Spatial,alpha_margin,AlphaEarth top-2 margin,0.0006865751875525,5.9773978556322926e-05,75000,3,24
+S2_Spatial,dominant_pixel_share,Dominant-fragment pixel share,0.0006791903480116,4.53468579664079e-05,75000,3,25
+S2_Spatial,sent_margin,Sentinel top-2 margin,0.0006046838136015,0.0001192346697834,75000,3,26
+S2_Spatial,alpha_conf,AlphaEarth confidence,0.0004035935441452,8.356085031651936e-05,75000,3,27
+S2_Spatial,sent_std_max_all,Sentinel maximum STD,0.000377566789852,0.0001303421474943,75000,3,28
+S2_Spatial,alph_std_mean_all,AlphaEarth mean STD,0.0003305580357099,0.0003371069534061,75000,3,29
+S2_Spatial,entropy_gap_alpha_minus_sent,Entropy gap (Alpha - Sentinel),0.0003282065563074,0.0001297989584216,75000,3,30
+S2_Spatial,alpha_entropy,AlphaEarth entropy,0.0003197363522307,0.0001765837226698,75000,3,31
+S2_Spatial,prob_diff_7,Delta P Alpha-Sentinel(Rapeseed),0.0003195968572505,9.120704272519392e-05,75000,3,32
+S2_Spatial,alph_std_max_all,AlphaEarth maximum STD,0.0001727809516169,0.0001231282880995,75000,3,33
+S2_Spatial,sent_conf,Sentinel confidence,0.0001575771678586,0.0002063488220153,75000,3,34
+S2_Spatial,prob_diff_8,Delta P Alpha-Sentinel(Peas),0.000128431178199,0.000200507877228,75000,3,35
+S2_Spatial,prob_diff_5,Delta P Alpha-Sentinel(Rye),0.0001213288449781,4.4164784237161016e-05,75000,3,36
+S2_Spatial,conf_gap_alpha_minus_sent,Confidence gap (Alpha - Sentinel),0.0001198828855262,0.0001997336081953,75000,3,37
+S2_Spatial,prob_diff_9,Delta P Alpha-Sentinel(Potatoes),0.0001181662563178,4.707474021543401e-05,75000,3,38
+S2_Spatial,is_reconstructed,Reconstructed parcel indicator,6.041172702631048e-05,9.333450571957723e-06,75000,3,39
+S2_Spatial,prob_diff_2,Delta P Alpha-Sentinel(Sunflower),3.441420512477015e-05,0.0002035235139312,75000,3,40
+S2_Spatial,prob_diff_0,Delta P Alpha-Sentinel(Wheat),2.9247088644268612e-05,0.0001774027989203,75000,3,41
+S2_Spatial,prob_diff_3,Delta P Alpha-Sentinel(Maize),2.356535701630857e-05,0.0001339018279407,75000,3,42
+S2_Spatial,prob_diff_6,Delta P Alpha-Sentinel(Grapes),1.5512483896344225e-05,0.0002187009853516,75000,3,43
+S2_Spatial,prob_diff_4,Delta P Alpha-Sentinel(Oats),8.47130570003074e-06,5.882198985234973e-05,75000,3,44
+S2_Spatial,prob_diff_1,Delta P Alpha-Sentinel(Barley),-0.0002643667647265,6.94522297796527e-05,75000,3,45
+S2_Spatial,experts_agree,Experts agree,-0.0004683062243177,9.642652970206528e-05,75000,3,46
+S3_Temporal,sent_prob_8,Sentinel P(Rapeseed),0.078042482832865,0.0004763215538606,75000,3,1
+S3_Temporal,alpha_prob_9,AlphaEarth P(Potatoes),0.0772710648936825,0.0001021135623884,75000,3,2
+S3_Temporal,sent_prob_4,Sentinel P(Oats),0.0738302571388067,0.0011430343288963,75000,3,3
+S3_Temporal,sent_prob_5,Sentinel P(Rye),0.0737719108130565,0.0003824763055534,75000,3,4
+S3_Temporal,sent_prob_1,Sentinel P(Barley),0.0701833685727795,0.0019982397072055,75000,3,5
+S3_Temporal,sent_prob_7,Sentinel P(Peas),0.0696983298212591,0.0003147575143748,75000,3,6
+S3_Temporal,sent_prob_0,Sentinel P(Wheat),0.0590548450885857,0.0015171145036063,75000,3,7
+S3_Temporal,sent_prob_9,Sentinel P(Potatoes),0.0454383873056162,0.0014488244508325,75000,3,8
+S3_Temporal,sent_prob_2,Sentinel P(Sunflower),0.0368773655644153,0.0012385028997993,75000,3,9
+S3_Temporal,alpha_prob_3,AlphaEarth P(Maize),0.0263503223631857,0.0003613264524977,75000,3,10
+S3_Temporal,alpha_prob_6,AlphaEarth P(Grapes),0.0143146499108681,9.866688542776932e-05,75000,3,11
+S3_Temporal,alpha_prob_7,AlphaEarth P(Peas),0.0129682321334092,0.0006299581244699,75000,3,12
+S3_Temporal,alpha_prob_2,AlphaEarth P(Sunflower),0.0074016142850845,0.0001468151443419,75000,3,13
+S3_Temporal,sent_prob_6,Sentinel P(Grapes),0.0068345029290738,0.0004911758359066,75000,3,14
+S3_Temporal,alpha_prob_4,AlphaEarth P(Oats),0.0059914235034957,0.0002990465829668,75000,3,15
+S3_Temporal,alpha_prob_5,AlphaEarth P(Rye),0.0050679623239194,0.0002166103139651,75000,3,16
+S3_Temporal,alpha_prob_8,AlphaEarth P(Rapeseed),0.0041978360919348,0.0001531083297307,75000,3,17
+S3_Temporal,sent_prob_3,Sentinel P(Maize),0.0032257547948287,0.0001042155766732,75000,3,18
+S3_Temporal,alpha_prob_0,AlphaEarth P(Wheat),0.0024743149036333,0.0002427278085434,75000,3,19
+S3_Temporal,alpha_prob_1,AlphaEarth P(Barley),0.0024489403424318,0.0004513184438709,75000,3,20
+S3_Temporal,sent_entropy,Sentinel entropy,0.0007585098408969,0.0001185572898822,75000,3,21
+S3_Temporal,prob_diff_9,Delta P Alpha-Sentinel(Potatoes),0.000568258274045,0.0001380378069975,75000,3,22
+S3_Temporal,sent_std_mean_all,Sentinel mean STD,0.0004760876072859,0.0002121001631438,75000,3,23
+S3_Temporal,dominant_pixel_share,Dominant-fragment pixel share,0.0003755993942544,8.486212264378665e-05,75000,3,24
+S3_Temporal,entropy_gap_alpha_minus_sent,Entropy gap (Alpha - Sentinel),0.0003647828192182,0.000144290206858,75000,3,25
+S3_Temporal,prob_diff_0,Delta P Alpha-Sentinel(Wheat),0.0002597048067718,6.869567665759872e-05,75000,3,26
+S3_Temporal,sent_std_max_all,Sentinel maximum STD,0.0002403474088816,0.0002053614074964,75000,3,27
+S3_Temporal,alph_std_mean_all,AlphaEarth mean STD,0.0001216873396822,0.0001376767949029,75000,3,28
+S3_Temporal,alpha_conf,AlphaEarth confidence,0.0001185436124035,0.0001520443841395,75000,3,29
+S3_Temporal,alpha_margin,AlphaEarth top-2 margin,9.569423197094049e-05,0.0002048075765345,75000,3,30
+S3_Temporal,sent_margin,Sentinel top-2 margin,9.13427296732235e-05,0.0001909287130729,75000,3,31
+S3_Temporal,log1p_parcel_pixels,log(1 + parcel pixels),8.742909776500903e-05,0.0002546868152246,75000,3,32
+S3_Temporal,conf_gap_alpha_minus_sent,Confidence gap (Alpha - Sentinel),8.396305841699518e-05,6.551900918561129e-05,75000,3,33
+S3_Temporal,prob_diff_5,Delta P Alpha-Sentinel(Rye),4.4650132236238406e-05,0.000226789581601,75000,3,34
+S3_Temporal,alpha_entropy,AlphaEarth entropy,3.0691715744953406e-05,5.371517314375733e-05,75000,3,35
+S3_Temporal,sent_conf,Sentinel confidence,1.7189652660694794e-05,9.923491585737746e-05,75000,3,36
+S3_Temporal,prob_diff_3,Delta P Alpha-Sentinel(Maize),9.634317920448332e-06,0.0002777343384599,75000,3,37
+S3_Temporal,is_reconstructed,Reconstructed parcel indicator,-4.309935629387418e-05,0.0001438020008602,75000,3,38
+S3_Temporal,prob_diff_4,Delta P Alpha-Sentinel(Oats),-4.631451658188013e-05,0.0001671527199301,75000,3,39
+S3_Temporal,prob_diff_8,Delta P Alpha-Sentinel(Rapeseed),-4.713655541588313e-05,0.000162783332013,75000,3,40
+S3_Temporal,prob_diff_1,Delta P Alpha-Sentinel(Barley),-0.0001584379957462,0.0001828331030466,75000,3,41
+S3_Temporal,prob_diff_2,Delta P Alpha-Sentinel(Sunflower),-0.0001701133755723,9.089545005858376e-05,75000,3,42
+S3_Temporal,experts_agree,Experts agree,-0.000173650657946,9.35634579791208e-05,75000,3,43
+S3_Temporal,prob_diff_6,Delta P Alpha-Sentinel(Grapes),-0.0001879128250869,0.0001130350914583,75000,3,44
+S3_Temporal,alph_std_max_all,AlphaEarth maximum STD,-0.000286841224898,0.0002495235235918,75000,3,45
+S3_Temporal,prob_diff_7,Delta P Alpha-Sentinel(Peas),-0.0003198533987929,0.000195694709399,75000,3,46

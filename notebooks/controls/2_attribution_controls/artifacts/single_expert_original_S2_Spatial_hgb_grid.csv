@@ -1,0 +1,9 @@
+config_id,val_select_macro_f1,learning_rate,max_iter,max_leaf_nodes,min_samples_leaf,l2_regularization,arm,scenario,candidate
+1,0.9125609218987613,0.03,220,31,20,0.0,original,S2_Spatial,hgb_sentinel_only
+2,0.9130872805445417,0.05,180,31,20,0.1,original,S2_Spatial,hgb_sentinel_only
+3,0.912570747211177,0.06,160,63,20,0.1,original,S2_Spatial,hgb_sentinel_only
+4,0.9130267284882393,0.08,130,31,30,0.5,original,S2_Spatial,hgb_sentinel_only
+5,0.9134270759144201,0.04,220,63,30,1.0,original,S2_Spatial,hgb_sentinel_only
+6,0.9125257968148993,0.06,180,127,40,1.0,original,S2_Spatial,hgb_sentinel_only
+7,0.9130562907920698,0.08,140,63,50,2.0,original,S2_Spatial,hgb_sentinel_only
+8,0.913423395493339,0.03,260,127,50,2.0,original,S2_Spatial,hgb_sentinel_only

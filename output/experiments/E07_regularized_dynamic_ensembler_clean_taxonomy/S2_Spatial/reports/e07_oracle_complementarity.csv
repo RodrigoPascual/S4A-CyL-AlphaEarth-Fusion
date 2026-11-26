@@ -1,0 +1,5 @@
+scenario_key,group,n,percentage
+S2_Spatial,both_correct,1248862,76.43923939142991
+S2_Spatial,sentinel_only,221054,13.530077482086208
+S2_Spatial,alpha_only,67384,4.124380201457097
+S2_Spatial,neither_correct,96497,5.906302925026793

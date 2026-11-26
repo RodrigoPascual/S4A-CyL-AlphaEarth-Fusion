@@ -1,0 +1,16 @@
+arm,scenario,auxiliary,mechanism,val_select_macro_f1,macro_f1_test,gain_vs_sentinel,info,w_sentinel
+original,S3_Temporal,alphaearth,alone,0.8225862011579566,0.723492746742506,-0.07636516734039456,{},
+original,S3_Temporal,alphaearth,late_fusion,0.9253554647710137,0.8204221530668441,0.02056423898394355,,0.61
+original,S3_Temporal,alphaearth,hgb_stacker,0.9294987478115543,0.8349811842040621,0.035123270121161565,,
+original,S3_Temporal,null_tile_freq,alone,0.1515491634444913,0.13992289563538438,-0.6599350184475161,"{""tiles"": 18, ""unseen_tile_share_test"": 0.0}",
+original,S3_Temporal,null_tile_freq,late_fusion,0.9223809748005829,0.7993674942574142,-0.0004904198254863656,,0.62
+original,S3_Temporal,null_tile_freq,hgb_stacker,0.9221351164934519,0.7992765008928033,-0.0005814131900971908,,
+original,S3_Temporal,null_tile_freq,hgb_stacker_plus_alphaearth,0.9300131642999698,0.8342498548634575,0.03439194078055696,,
+original,S3_Temporal,null_location_year,alone,0.29011545635803937,0.2892030905115295,-0.510654823571371,"{""n_iter"": 88}",
+original,S3_Temporal,null_location_year,late_fusion,0.9227859764846273,0.8033136756957822,0.003455761612881636,,0.63
+original,S3_Temporal,null_location_year,hgb_stacker,0.9327368658425021,0.8129980019583949,0.013140087875494366,,
+original,S3_Temporal,null_location_year,hgb_stacker_plus_alphaearth,0.9360927748865651,0.8387149515800054,0.038857037497104896,,
+original,S3_Temporal,null_parcel_history,alone,0.35315914141277477,0.3829256187705562,-0.4169322953123443,"{""rows_with_history_val"": 0.6798562299299663, ""rows_with_history_test"": 0.9427477226427726}",
+original,S3_Temporal,null_parcel_history,late_fusion,0.9241017408295086,0.8066786412531096,0.0068207271702090955,,0.64
+original,S3_Temporal,null_parcel_history,hgb_stacker,0.9352807943142821,0.8280663035096557,0.028208389426755187,,
+original,S3_Temporal,null_parcel_history,hgb_stacker_plus_alphaearth,0.9381002279094381,0.851050489761405,0.05119257567850444,,

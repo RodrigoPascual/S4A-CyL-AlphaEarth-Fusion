@@ -1,0 +1,2 @@
+scenario_key,model,macro_f1_test,accuracy_test
+S1_Regional,Sentinel_fixed,0.9154989736958262,0.9331019524290632

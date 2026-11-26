@@ -1,0 +1,20 @@
+{
+  "meta_select_size": 0.3,
+  "random_state": 42,
+  "hgb_max_fit_rows": 400000,
+  "catboost_enabled": true,
+  "catboost_task_type": "GPU",
+  "catboost_iterations": 700,
+  "catboost_max_fit_rows": 0,
+  "tabm_enabled": true,
+  "tabm_max_fit_rows": 0,
+  "tabm_epochs": 80,
+  "tabm_batch_size": 2048,
+  "tabm_patience": 12,
+  "tabm_preprocessor": "quantile",
+  "tabm_n_bins": 48,
+  "tabm_d_embedding": 16,
+  "tabm_bin_sample_rows": 200000,
+  "tabm_bf16": true,
+  "class_balance": "natural_distribution"
+}

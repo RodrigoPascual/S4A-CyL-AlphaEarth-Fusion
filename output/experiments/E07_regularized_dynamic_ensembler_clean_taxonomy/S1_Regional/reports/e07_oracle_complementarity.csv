@@ -1,0 +1,5 @@
+scenario_key,group,n,percentage
+S1_Regional,both_correct,933698,81.46300435715021
+S1_Regional,sentinel_only,135788,11.847190885756115
+S1_Regional,alpha_only,26597,2.3205271157131366
+S1_Regional,neither_correct,50079,4.369277641380537

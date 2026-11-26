@@ -1,0 +1,4 @@
+model,macro_f1_test,scenario_key,w_sentinel,w_alpha
+Sentinel_std_gate,0.9158440209045235,S1_Regional,,
+AlphaEarth_meanstd,0.8159583049383766,S1_Regional,,
+LateFusion_val_weight,0.920774175769206,S1_Regional,0.58,0.42

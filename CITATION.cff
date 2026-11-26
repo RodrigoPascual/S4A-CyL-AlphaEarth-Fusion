@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article below."
+title: "S4A-CyL-AlphaEarth-Fusion"
+type: software
+license: MIT
+authors:
+  - family-names: Pascual-García
+    given-names: Rodrigo
+    orcid: "https://orcid.org/0009-0005-8791-4159"
+  - family-names: Camps-Valls
+    given-names: Gustau
+  - family-names: Latorre-Carmona
+    given-names: Pedro
+  - family-names: Díez-Pastor
+    given-names: José Francisco
+  - family-names: Aroca-Fernández
+    given-names: José Manuel
+preferred-citation:
+  type: article
+  title: "When do Earth embeddings help crop mapping? Controlled evidence from fusing AlphaEarth with Sentinel-2 parcel time series"
+  journal: "Remote Sensing of Environment"
+  authors:
+    - family-names: Pascual-García
+      given-names: Rodrigo
+    - family-names: Camps-Valls
+      given-names: Gustau
+    - family-names: Latorre-Carmona
+      given-names: Pedro
+    - family-names: Díez-Pastor
+      given-names: José Francisco
+    - family-names: Aroca-Fernández
+      given-names: José Manuel

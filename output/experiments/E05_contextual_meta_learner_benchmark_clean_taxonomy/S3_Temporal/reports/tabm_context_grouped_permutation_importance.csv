@@ -1,0 +1,6 @@
+scenario_key,feature_group,importance_mean_macro_f1_drop,importance_std,baseline_macro_f1,n_features,n_audit_rows,model
+S3_Temporal,Sentinel class probabilities,0.6499063757333207,0.0023034219526637534,0.9275370484722885,10,30000,TabM context
+S3_Temporal,AlphaEarth class probabilities,0.2112907706420888,0.0019252021316717993,0.9275370484722885,10,30000,TabM context
+S3_Temporal,Parcel and uncertainty context,0.001282843088522334,7.494150334141914e-05,0.9275370484722885,7,30000,TabM context
+S3_Temporal,Classwise expert differences,0.0005096590855960259,0.00018506735185336298,0.9275370484722885,10,30000,TabM context
+S3_Temporal,"Confidence, margin and entropy",-0.0003564292602670216,0.00035147093793364004,0.9275370484722885,9,30000,TabM context

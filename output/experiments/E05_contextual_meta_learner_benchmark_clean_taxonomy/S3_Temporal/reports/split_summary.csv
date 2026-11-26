@@ -1,0 +1,4 @@
+n_rows,n_unique_parcel_year,n_classes,n_unique_parcels,n_years,n_tiles,scenario_key,scenario_name,split,sent_mean_cols,sent_std_cols,alph_mean_cols,alph_std_cols
+2957679,2957679,69,1259212,4,18,S3_Temporal,Escenario_3_Temporal,train,156,156,64,64
+968431,968431,69,748166,4,18,S3_Temporal,Escenario_3_Temporal,val,156,156,64,64
+881296,881296,67,881296,1,18,S3_Temporal,Escenario_3_Temporal,test,156,156,64,64

@@ -1,0 +1,33 @@
+name: s4a-alphaearth-fusion
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.11.14
+  - pytorch=2.7.1
+  - pytorch-cuda=11.8
+  - numpy
+  - scipy
+  - pandas=2.3.3
+  - polars=1.38.1
+  - scikit-learn=1.7.2
+  - catboost=1.2.10
+  - matplotlib
+  - seaborn
+  - geopandas
+  - shapely
+  - pyproj
+  - rasterio
+  - h5py
+  - pillow
+  - pymupdf
+  - jupyter
+  - nbconvert
+  - ipython
+  - pytest
+  - pip
+  - pip:
+      - tabm==0.0.3
+      - rtdl_num_embeddings
+      - earthengine-api==1.7.36

@@ -1,0 +1,4 @@
+model,macro_f1_test,scenario_key,w_sentinel,w_alpha
+Sentinel_std_gate,0.8680880036408152,S2_Spatial,,
+AlphaEarth_std_gate,0.7627595009518842,S2_Spatial,,
+LateFusion_val_weight,0.8785150423455017,S2_Spatial,0.6,0.4

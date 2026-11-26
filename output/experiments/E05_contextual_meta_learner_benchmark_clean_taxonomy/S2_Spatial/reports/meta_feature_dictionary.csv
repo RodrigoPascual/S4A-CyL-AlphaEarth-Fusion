@@ -1,0 +1,47 @@
+feature,display_feature
+sent_prob_0,Sentinel P(Wheat)
+alpha_prob_0,AlphaEarth P(Wheat)
+prob_diff_0,Delta P Alpha-Sentinel(Wheat)
+sent_prob_1,Sentinel P(Barley)
+alpha_prob_1,AlphaEarth P(Barley)
+prob_diff_1,Delta P Alpha-Sentinel(Barley)
+sent_prob_2,Sentinel P(Sunflower)
+alpha_prob_2,AlphaEarth P(Sunflower)
+prob_diff_2,Delta P Alpha-Sentinel(Sunflower)
+sent_prob_3,Sentinel P(Maize)
+alpha_prob_3,AlphaEarth P(Maize)
+prob_diff_3,Delta P Alpha-Sentinel(Maize)
+sent_prob_4,Sentinel P(Oats)
+alpha_prob_4,AlphaEarth P(Oats)
+prob_diff_4,Delta P Alpha-Sentinel(Oats)
+sent_prob_5,Sentinel P(Rye)
+alpha_prob_5,AlphaEarth P(Rye)
+prob_diff_5,Delta P Alpha-Sentinel(Rye)
+sent_prob_6,Sentinel P(Grapes)
+alpha_prob_6,AlphaEarth P(Grapes)
+prob_diff_6,Delta P Alpha-Sentinel(Grapes)
+sent_prob_7,Sentinel P(Rapeseed)
+alpha_prob_7,AlphaEarth P(Rapeseed)
+prob_diff_7,Delta P Alpha-Sentinel(Rapeseed)
+sent_prob_8,Sentinel P(Peas)
+alpha_prob_8,AlphaEarth P(Peas)
+prob_diff_8,Delta P Alpha-Sentinel(Peas)
+sent_prob_9,Sentinel P(Potatoes)
+alpha_prob_9,AlphaEarth P(Potatoes)
+prob_diff_9,Delta P Alpha-Sentinel(Potatoes)
+sent_conf,Sentinel confidence
+alpha_conf,AlphaEarth confidence
+sent_margin,Sentinel top-2 margin
+alpha_margin,AlphaEarth top-2 margin
+sent_entropy,Sentinel entropy
+alpha_entropy,AlphaEarth entropy
+conf_gap_alpha_minus_sent,Confidence gap (Alpha - Sentinel)
+entropy_gap_alpha_minus_sent,Entropy gap (Alpha - Sentinel)
+experts_agree,Experts agree
+log1p_parcel_pixels,log(1 + parcel pixels)
+sent_std_mean_all,Sentinel mean STD
+sent_std_max_all,Sentinel maximum STD
+alph_std_mean_all,AlphaEarth mean STD
+alph_std_max_all,AlphaEarth maximum STD
+dominant_pixel_share,Dominant-fragment pixel share
+is_reconstructed,Reconstructed parcel indicator

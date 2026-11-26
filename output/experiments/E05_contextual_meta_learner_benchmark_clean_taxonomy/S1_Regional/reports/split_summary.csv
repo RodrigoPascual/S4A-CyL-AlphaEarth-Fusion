@@ -1,0 +1,4 @@
+n_rows,n_unique_parcel_year,n_classes,n_unique_parcels,n_years,n_tiles,scenario_key,scenario_name,split,sent_mean_cols,sent_std_cols,alph_mean_cols,alph_std_cols
+2773707,2773707,69,1235411,5,18,S1_Regional,Escenario_1_Regional,train,156,156,64,64
+1130488,1130488,67,835066,5,18,S1_Regional,Escenario_1_Regional,val,156,156,64,64
+1185280,1185280,71,853142,5,18,S1_Regional,Escenario_1_Regional,test,156,156,64,64

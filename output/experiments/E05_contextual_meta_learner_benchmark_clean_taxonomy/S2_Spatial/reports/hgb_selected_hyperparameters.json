@@ -1,0 +1,23 @@
+{
+  "raw_probs": {
+    "learning_rate": 0.03,
+    "max_iter": 260,
+    "max_leaf_nodes": 127,
+    "min_samples_leaf": 50,
+    "l2_regularization": 2.0
+  },
+  "probs": {
+    "learning_rate": 0.06,
+    "max_iter": 180,
+    "max_leaf_nodes": 127,
+    "min_samples_leaf": 40,
+    "l2_regularization": 1.0
+  },
+  "context": {
+    "learning_rate": 0.04,
+    "max_iter": 220,
+    "max_leaf_nodes": 63,
+    "min_samples_leaf": 30,
+    "l2_regularization": 1.0
+  }
+}

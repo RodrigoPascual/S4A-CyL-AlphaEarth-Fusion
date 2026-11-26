@@ -1,0 +1,5 @@
+scenario_key,group,n,percentage
+S3_Temporal,both_correct,276127,32.95374395976719
+S3_Temporal,sentinel_only,426922,50.950027627836924
+S3_Temporal,alpha_only,33386,3.984375652655435
+S3_Temporal,neither_correct,101488,12.111852759740453

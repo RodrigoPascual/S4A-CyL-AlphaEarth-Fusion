@@ -1,0 +1,6 @@
+variant,loss_strategy,balanced_training,max_balanced_per_class,interpretation
+alpha_ce_unweighted_full,cross_entropy_unweighted,False,,AlphaEarth with plain cross entropy on the natural train distribution.
+alpha_ce_weighted_full,cross_entropy_weighted,False,,AlphaEarth with class-weighted cross entropy on the full train set.
+alpha_focal_unweighted_full,focal_unweighted,False,,"AlphaEarth with focal loss only, isolating hard-example emphasis."
+alpha_focal_smoothed_weighted_full,focal_smoothed_weighted,False,,Current AlphaEarth baseline: focal loss with smoothed class weights.
+alpha_focal_smoothed_weighted_balanced_subset,focal_smoothed_weighted,True,250000.0,"Class-balanced under-sampled AlphaEarth train subset, evaluated on natural validation/test."
