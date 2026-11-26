@@ -1,6 +1,6 @@
 # S4A-CyL-AlphaEarth-Fusion
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24567791.svg)](https://doi.org/10.5281/zenodo.24567791)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24567790.svg)](https://doi.org/10.5281/zenodo.24567790)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](environment.yml)
 [![PyTorch 2.7](https://img.shields.io/badge/PyTorch-2.7-EE4C2C.svg)](environment.yml)
